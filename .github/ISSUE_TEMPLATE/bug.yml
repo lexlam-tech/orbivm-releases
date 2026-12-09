@@ -1,0 +1,34 @@
+name: Relatar problema / Bug report
+description: Algo no Orbivm não funcionou como esperado. / Something in Orbivm did not work as expected.
+labels: ["problema"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Vulnerabilidade de segurança? Não abra issue pública:** escreva para security@orbivm.com.
+        **Security vulnerability? Do not open a public issue:** email security@orbivm.com.
+        Remova nomes de hosts, IPs, usuários e qualquer dado da sua empresa. / Remove hostnames, IPs, usernames and company data.
+  - type: input
+    id: version
+    attributes:
+      label: Versão do Orbivm / Orbivm version
+      description: Em Novidades da versão ou Suporte e licença. / Shown in Release notes or Support & license.
+    validations:
+      required: true
+  - type: input
+    id: esxi
+    attributes:
+      label: Versão do ESXi / vCenter
+  - type: textarea
+    id: what
+    attributes:
+      label: O que aconteceu e o que você esperava? / What happened and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para reproduzir / Steps to reproduce
+  - type: markdown
+    attributes:
+      value: O arquivo de Suporte e licença › "Gerar arquivo de suporte" não contém senhas, endereços nem nomes de hosts e pode ser anexado. / The support file from Support & license contains no passwords, addresses or hostnames and can be attached.

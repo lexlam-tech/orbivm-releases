@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Vulnerabilidade de segurança / Security vulnerability
+    url: https://orbivm.com/.well-known/security.txt
+    about: Relate em privado para security@orbivm.com. / Report privately to security@orbivm.com.
+  - name: Suporte comercial (Pro / Enterprise) / Commercial support
+    url: https://conta.orbivm.com
+    about: Clientes com licença abrem chamado pelo portal. / Licensed customers open tickets in the portal.
