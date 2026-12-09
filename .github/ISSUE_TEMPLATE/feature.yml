@@ -1,0 +1,29 @@
+name: Sugerir recurso / Feature request
+description: Uma ferramenta ou recurso que ajudaria no seu dia a dia com ESXi. / A tool or feature that would help your ESXi work.
+labels: ["ideia"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Antes de abrir, procure se a ideia já existe e vote com 👍 nela. As mais votadas orientam o roteiro.
+        Search first and 👍 an existing idea — the most voted ones shape the roadmap.
+        **Não cole** nomes de hosts, endereços IP, senhas ou dados da sua empresa. / **Do not paste** hostnames, IPs, passwords or company data.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Qual problema você quer resolver? / What problem do you want to solve?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Como imagina a solução? / How do you picture the solution?
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área / Area
+      options: [Inventário e diagnóstico, CVEs e patches, Backup e restauração, Conversão (Proxmox/KVM), Alertas e integrações, API e automação, Console, Outro]
+  - type: input
+    id: scale
+    attributes:
+      label: Versão do ESXi e quantidade de hosts (opcional) / ESXi version and host count (optional)
